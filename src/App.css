@@ -1,10 +1,28 @@
+/* :root {
+  --surface-bg-colour: #e8e8e8;
+  --surface-text-colour: inherit; or #777 for button
+  --surface-control-colour:  #f5f5f5;
+  --surface-control-border: #999;
+  --surface-control-hover: #ccc
+} */
+
+
+:root {
+  --surface-bg-colour: #1e293b;
+  --surface-text-colour: white;
+  --surface-control-colour: #10172a;
+  --surface-control-border: #2c385a;
+  --surface-control-hover: #9da4af;
+}
+
+
 .sidebar {
   position: absolute;
   left: 0;
   top: 0;
   bottom: 0;
   width: 16px;
-  background-color: #e8e8e8;
+  background-color: var(--surface-bg-colour);
   display: flex;
 }
 
@@ -25,6 +43,7 @@
   border: none;
   resize: none;
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+  color: var(--surface-text-colour);
 }
 
 .sidebar textarea:focus {
@@ -41,7 +60,7 @@
   top: 0;
   align-items: center;
   justify-content: center;
-  background-color: #ececec;
+  background-color: var(--surface-control-colour);
   color: #555;
   display: flex;
   width: 16px;
@@ -82,9 +101,9 @@
 }
 
 .controls__button {
-  background-color: #f5f5f5;
-  color: #777;
-  border: 1px solid #999;
+  background-color: var(--surface-control-colour);
+  color: var(--surface-text-colour);
+  border: 1px solid var(--surface-control-border) ;
   min-width: 32px;
   min-height: 32px;
   text-transform: none;
@@ -109,6 +128,6 @@
 
 .controls__button:hover {
   cursor: pointer;
-  background-color: #ccc;
+  background-color: var(--surface-control-hover);
   color: black;
 } 
